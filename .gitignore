@@ -1,0 +1,21 @@
+# Maven
+target/
+
+# Eclipse (se regeneran al importar el proyecto Maven)
+.classpath
+.project
+.settings/
+bin/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# Compilados y sistema
+*.class
+.DS_Store
+desktop.ini
+
+# Salida generada al ejecutar RedirigirSalida
+**/RedirigirSalida-*.txt
